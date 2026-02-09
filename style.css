@@ -1,0 +1,30 @@
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.clock {
+  padding: 4% 4%; 
+  border-radius: 20px;
+  text-align: center;
+  background: #FFC5D3;
+  color: #fff;
+  max-width: 100%; 
+}
+
+#time {
+  font-family: 'Archivo Black', sans-serif;
+  font-size: 8vw; 
+  font-weight: 900;
+  line-height: 1;
+}
+
+#Date {
+  font-family: 'Archivo', sans-serif;
+  font-size: 2vw; 
+  margin-top: 0vw; 
+  letter-spacing: 0.1vw;
+  opacity: 0.9;
+}
+
